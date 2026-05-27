@@ -1,0 +1,56 @@
+HELP.md
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Maven ###
+.mvn/
+mvnw
+mvnw.cmd
+
+### Documentation Files (Exclude from Git) ###
+API-DOCUMENTATION.md
+BACKEND-INTERVIEW-GUIDE.md
+CODING-INTERVIEW-SNIPPETS.md
+INTERVIEW-PART1-OVERVIEW.md
+INTERVIEW-PART2-FLOWS.md
+INTERVIEW-PART3-APIS-SECURITY.md
+INTERVIEW-PART4-DATABASE-CONCURRENCY.md
+INTERVIEW-PART5-EDGE-CASES-TECH.md
+QUICK-INTERVIEW-CHEATSHEET.md
+PROJECT-DIAGRAMS.md
+PROJECT-FLOW-EXPLANATION.md
+frontend-tasks.md
+test-api.html
+
+### Frontend ###
+frontend/node_modules/
