@@ -37,20 +37,8 @@ build/
 mvnw
 mvnw.cmd
 
-### Documentation Files (Exclude from Git) ###
-API-DOCUMENTATION.md
-BACKEND-INTERVIEW-GUIDE.md
-CODING-INTERVIEW-SNIPPETS.md
-INTERVIEW-PART1-OVERVIEW.md
-INTERVIEW-PART2-FLOWS.md
-INTERVIEW-PART3-APIS-SECURITY.md
-INTERVIEW-PART4-DATABASE-CONCURRENCY.md
-INTERVIEW-PART5-EDGE-CASES-TECH.md
-QUICK-INTERVIEW-CHEATSHEET.md
-PROJECT-DIAGRAMS.md
-PROJECT-FLOW-EXPLANATION.md
-frontend-tasks.md
-test-api.html
+### Kiro IDE ###
+.kiro/
 
-### Frontend ###
-frontend/node_modules/
+### Test Files ###
+test-api.html
